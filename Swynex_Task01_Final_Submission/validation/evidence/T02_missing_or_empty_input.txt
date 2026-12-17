@@ -1,0 +1,18 @@
+T02 evidence - input: validation/synthetic_inputs/SYNTHETIC_T02_missing_values.csv (SYNTHETIC)
+missing_value_report.csv:
+         field  n_rows  n_missing  pct_missing
+   customer_id      35          0         0.00
+ tenure_months      35          1         2.86
+monthly_charge      35          1         2.86
+       tickets      35          1         2.86
+      contract      35          1         2.86
+         churn      35          1         2.86
+rejected_rows.csv:
+row_id source_line  customer_id tenure_months monthly_charge tickets  contract churn          reject_reason
+ R0031          32 CUSTOMER-950           NaN            300       2   Monthly     0  missing:tenure_months
+ R0032          33 CUSTOMER-951            12            250       1       NaN     1       missing:contract
+ R0033          34 CUSTOMER-952            20            400       3    Annual   NaN          missing:churn
+ R0034          35 CUSTOMER-953             8            NaN       0 Quarterly     0 missing:monthly_charge
+ R0035          36 CUSTOMER-954            30            500     NaN   Monthly     1        missing:tickets
+clean_table.csv rows: 30
+Header-only input validation/synthetic_inputs/SYNTHETIC_T02b_header_only.csv -> EmptyInputError: Input has no data rows

@@ -1,0 +1,7 @@
+field,n_rows,n_missing,pct_missing
+customer_id,35,0,0.0
+tenure_months,35,1,2.86
+monthly_charge,35,1,2.86
+tickets,35,1,2.86
+contract,35,1,2.86
+churn,35,1,2.86

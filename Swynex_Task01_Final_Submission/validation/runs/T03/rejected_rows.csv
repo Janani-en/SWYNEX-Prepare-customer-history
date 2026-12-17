@@ -1,0 +1,7 @@
+row_id,source_line,customer_id,tenure_months,monthly_charge,tickets,contract,churn,reject_reason
+R0031,32,CUSTOMER-960,-5,300,2,Monthly,0,negative:tenure_months
+R0032,33,CUSTOMER-961,12,250,1,Annual,2,invalid_churn
+R0033,34,CUSTOMER-962,20,400,3,Biennial,0,invalid_contract:Biennial
+R0034,35,CUSTOMER-963,8,150,3.5,Quarterly,0,not_integer:tickets
+R0035,36,CUSTOMER-964,30,abc,1,Monthly,1,not_numeric:monthly_charge
+R0036,37,BAD-965,30,500,1,Monthly,1,invalid_customer_id

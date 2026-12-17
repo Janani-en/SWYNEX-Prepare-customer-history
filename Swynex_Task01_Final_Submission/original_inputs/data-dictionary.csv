@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+customer_id,CUSTOMER-001,Synthetic identifier; preserve as text
+tenure_months,52,Tenure months; fictional practice value
+monthly_charge,736,Monthly charge; fictional practice value
+tickets,1,Tickets; fictional practice value
+contract,Monthly,Contract; fictional practice value
+churn,1,Churn; fictional practice value

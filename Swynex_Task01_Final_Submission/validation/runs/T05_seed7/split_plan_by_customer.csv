@@ -1,0 +1,9 @@
+customer_id,split,n_rows,churn_rate
+CUSTOMER-001,train,20,0.35
+CUSTOMER-002,train,20,0.3
+CUSTOMER-003,test,20,0.05
+CUSTOMER-004,train,20,0.3
+CUSTOMER-005,train,20,0.15
+CUSTOMER-006,test,20,0.15
+CUSTOMER-007,train,20,0.1
+CUSTOMER-008,train,20,0.2

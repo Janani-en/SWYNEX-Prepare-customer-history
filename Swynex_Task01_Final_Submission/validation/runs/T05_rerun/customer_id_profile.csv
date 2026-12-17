@@ -1,0 +1,9 @@
+customer_id,n_rows,n_distinct_contracts,n_distinct_churn,n_distinct_tenure,churn_rate
+CUSTOMER-001,20,3,2,17,0.35
+CUSTOMER-002,20,3,2,16,0.3
+CUSTOMER-003,20,3,2,19,0.05
+CUSTOMER-004,20,3,2,17,0.3
+CUSTOMER-005,20,3,2,18,0.15
+CUSTOMER-006,20,3,2,19,0.15
+CUSTOMER-007,20,3,2,20,0.1
+CUSTOMER-008,20,3,2,18,0.2

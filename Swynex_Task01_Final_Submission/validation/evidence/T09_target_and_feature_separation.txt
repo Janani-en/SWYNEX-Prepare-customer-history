@@ -1,0 +1,10 @@
+T09 evidence
+X_train columns: ['tenure_months', 'monthly_charge', 'tickets', 'contract_Annual', 'contract_Monthly', 'contract_Quarterly']
+y_train columns: ['churn']
+clean_table.csv columns: ['row_id', 'customer_id', 'tenure_months', 'monthly_charge', 'tickets', 'contract', 'churn']
+  OK  no identifier/target columns in X_train/X_test
+  OK  y files contain only the churn column
+  OK  X/y row counts match (120/40)
+  OK  X/y rows align with split_plan.csv and clean_table.csv
+  OK  feature set = 3 numeric + 3 contract indicators
+  OK  original column names preserved in clean_table.csv

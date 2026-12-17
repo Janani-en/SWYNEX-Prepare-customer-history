@@ -1,0 +1,6 @@
+row_id,source_line,customer_id,tenure_months,monthly_charge,tickets,contract,churn,reject_reason
+R0031,32,CUSTOMER-950,,300,2,Monthly,0,missing:tenure_months
+R0032,33,CUSTOMER-951,12,250,1,,1,missing:contract
+R0033,34,CUSTOMER-952,20,400,3,Annual,,missing:churn
+R0034,35,CUSTOMER-953,8,,0,Quarterly,0,missing:monthly_charge
+R0035,36,CUSTOMER-954,30,500,,Monthly,1,missing:tickets

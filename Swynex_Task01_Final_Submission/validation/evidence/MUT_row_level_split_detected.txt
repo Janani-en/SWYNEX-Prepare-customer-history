@@ -1,0 +1,4 @@
+MUTATION CHECK (in-memory only): grouped split replaced by row-level ShuffleSplit
+customer_ids in both train and test under the mutant: 8 of 8
+leakage detected by pipeline summary: True
+Restored grouped split on the same data: ids_in_both_train_and_test = 0

@@ -1,0 +1,31 @@
+T05 evidence
+churn rate by split: {'test': 0.225, 'train': 0.1917}
+churn counts by split:
+churn   0   1
+split        
+test   31   9
+train  97  23
+split_plan_by_customer.csv:
+ customer_id split  n_rows  churn_rate
+CUSTOMER-001 train      20        0.35
+CUSTOMER-002  test      20        0.30
+CUSTOMER-003 train      20        0.05
+CUSTOMER-004 train      20        0.30
+CUSTOMER-005 train      20        0.15
+CUSTOMER-006  test      20        0.15
+CUSTOMER-007 train      20        0.10
+CUSTOMER-008 train      20        0.20
+seed 7 test IDs: ['CUSTOMER-003', 'CUSTOMER-006']
+negative control (row-level stratified split): shared customer_ids = 8
+  guard: GroupLeakageError: 8 customer_id value(s) in both train and test: ['CUSTOMER-001', 'CUSTOMER-002', 'CUSTOMER-003', 'CUSTOMER-004', 'CUSTOMER-005', 'CUSTOMER-006', 'CUSTOMER-007', 'CUSTOMER-008']
+single-ID input: ValueError: Need at least 2 distinct customer_id values for a grouped split
+  OK  no customer_id in both train and test
+  OK  row ids disjoint and union covers all 160
+  OK  every customer_id has all 20 rows on one side
+  OK  train==120 rows/6 IDs, test==40 rows/2 IDs
+  OK  same seed reproduces identical split
+  OK  different seed (7) changes the test IDs
+  OK  seed-7 run also has 0 overlapping IDs
+  OK  negative control: row-level split shares IDs
+  OK  negative control: guard raises on row-level split
+  OK  single-ID input rejected

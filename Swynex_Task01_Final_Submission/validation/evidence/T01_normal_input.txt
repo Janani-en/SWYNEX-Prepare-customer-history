@@ -1,0 +1,79 @@
+T01 evidence - pipeline run on original_inputs/practice-data.csv
+{
+  "input_file": "practice-data.csv",
+  "input_sha256": "656f4e65a8ffc8c245d50069ac07f9920b3cfbf604c8a6bb76814e8c62fd7033",
+  "seed": 42,
+  "test_size": 0.2,
+  "split_method": "GroupShuffleSplit(group=customer_id)",
+  "rows_in": 160,
+  "rows_clean": 160,
+  "rows_rejected": 0,
+  "missing_cells_total": 0,
+  "n_train": 120,
+  "n_test": 40,
+  "unique_customer_ids": 8,
+  "n_train_customer_ids": 6,
+  "n_test_customer_ids": 2,
+  "train_customer_ids": [
+    "CUSTOMER-001",
+    "CUSTOMER-003",
+    "CUSTOMER-004",
+    "CUSTOMER-005",
+    "CUSTOMER-007",
+    "CUSTOMER-008"
+  ],
+  "test_customer_ids": [
+    "CUSTOMER-002",
+    "CUSTOMER-006"
+  ],
+  "ids_in_both_train_and_test": 0,
+  "churn_rate_all": 0.2,
+  "churn_rate_train": 0.1917,
+  "churn_rate_test": 0.225,
+  "churn_counts_train": {
+    "0": 97,
+    "1": 23
+  },
+  "churn_counts_test": {
+    "0": 31,
+    "1": 9
+  },
+  "train_has_both_churn_classes": true,
+  "test_has_both_churn_classes": true,
+  "encoder_categories": [
+    "Annual",
+    "Monthly",
+    "Quarterly"
+  ],
+  "feature_columns": [
+    "tenure_months",
+    "monthly_charge",
+    "tickets",
+    "contract_Annual",
+    "contract_Monthly",
+    "contract_Quarterly"
+  ],
+  "target_column": "churn",
+  "unseen_contract_rows_train": 0,
+  "unseen_contract_rows_test": 0,
+  "ids_with_multiple_contracts": 8
+}
+Checks:
+  OK  rows_in==160
+  OK  rows_clean==160
+  OK  rows_rejected==0
+  OK  8 distinct customer_ids
+  OK  2 test IDs (ceil(0.2*8)) / 6 train IDs
+  OK  train=120, test=40 rows
+  OK  no customer_id in both train and test
+  OK  no NaN in feature matrices
+  OK  one-hot rows sum to 1 (train)
+  OK  one-hot rows sum to 1 (test)
+  OK  3 contract indicator columns
+X_train.csv head:
+ tenure_months  monthly_charge  tickets  contract_Annual  contract_Monthly  contract_Quarterly
+            52             736        1                0                 1                   0
+            25             104        6                0                 1                   0
+            25             850        2                0                 0                   1
+            40             113        3                0                 0                   1
+            31             590        5                0                 1                   0

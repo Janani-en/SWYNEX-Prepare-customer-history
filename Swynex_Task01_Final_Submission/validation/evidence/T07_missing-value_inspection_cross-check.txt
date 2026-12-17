@@ -1,0 +1,10 @@
+T07 evidence
+independent (csv module): {'customer_id': 0, 'tenure_months': 0, 'monthly_charge': 0, 'tickets': 0, 'contract': 0, 'churn': 0}
+pipeline report:
+         field  n_rows  n_missing  pct_missing
+   customer_id     160          0          0.0
+ tenure_months     160          0          0.0
+monthly_charge     160          0          0.0
+       tickets     160          0          0.0
+      contract     160          0          0.0
+         churn     160          0          0.0

@@ -1,0 +1,32 @@
+T04 evidence
+(a) guard: LeakageError: fit_encoder received non-train rows; fit on the train partition only
+(b) synthetic train contracts=['Monthly', 'Annual', 'Monthly']
+    synthetic test contracts=['Quarterly', 'Monthly']
+    train-fitted categories=['Annual', 'Monthly']
+    transformed test (row 'd' has unseen 'Quarterly'):
+ tenure_months  monthly_charge  tickets  contract_Annual  contract_Monthly
+             1               1        1                0                 0
+             1               1        1                0                 1
+    unseen rows=1
+(b2) negative control, encoder fitted on train+test categories=['Annual', 'Monthly', 'Quarterly']
+(c) real encoder_categories.json:
+{
+  "column": "contract",
+  "encoder": "sklearn.preprocessing.OneHotEncoder",
+  "categories": [
+    "Annual",
+    "Monthly",
+    "Quarterly"
+  ],
+  "feature_names_out": [
+    "contract_Annual",
+    "contract_Monthly",
+    "contract_Quarterly"
+  ],
+  "fitted_on_rows": 120,
+  "fitted_on_split": "train",
+  "unseen_policy": "handle_unknown='ignore' -> all-zero indicator row"
+}
+    loaded contract_encoder.joblib categories_=['Annual', 'Monthly', 'Quarterly']
+    train columns: ['tenure_months', 'monthly_charge', 'tickets', 'contract_Annual', 'contract_Monthly', 'contract_Quarterly']
+    test columns:  ['tenure_months', 'monthly_charge', 'tickets', 'contract_Annual', 'contract_Monthly', 'contract_Quarterly']

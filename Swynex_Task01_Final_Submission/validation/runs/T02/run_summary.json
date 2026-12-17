@@ -1,0 +1,81 @@
+{
+  "input_file": "SYNTHETIC_T02_missing_values.csv",
+  "input_sha256": "ce423b9e2a632b52358b315f8881c4c945fbfcbeaea985389f11d5af66333e98",
+  "seed": 42,
+  "test_size": 0.2,
+  "split_method": "GroupShuffleSplit(group=customer_id)",
+  "rows_in": 35,
+  "rows_clean": 30,
+  "rows_rejected": 5,
+  "missing_cells_total": 5,
+  "n_train": 24,
+  "n_test": 6,
+  "unique_customer_ids": 30,
+  "n_train_customer_ids": 24,
+  "n_test_customer_ids": 6,
+  "train_customer_ids": [
+    "CUSTOMER-900",
+    "CUSTOMER-901",
+    "CUSTOMER-902",
+    "CUSTOMER-903",
+    "CUSTOMER-904",
+    "CUSTOMER-905",
+    "CUSTOMER-906",
+    "CUSTOMER-907",
+    "CUSTOMER-910",
+    "CUSTOMER-911",
+    "CUSTOMER-912",
+    "CUSTOMER-913",
+    "CUSTOMER-914",
+    "CUSTOMER-916",
+    "CUSTOMER-918",
+    "CUSTOMER-919",
+    "CUSTOMER-920",
+    "CUSTOMER-921",
+    "CUSTOMER-922",
+    "CUSTOMER-924",
+    "CUSTOMER-925",
+    "CUSTOMER-926",
+    "CUSTOMER-928",
+    "CUSTOMER-929"
+  ],
+  "test_customer_ids": [
+    "CUSTOMER-908",
+    "CUSTOMER-909",
+    "CUSTOMER-915",
+    "CUSTOMER-917",
+    "CUSTOMER-923",
+    "CUSTOMER-927"
+  ],
+  "ids_in_both_train_and_test": 0,
+  "churn_rate_all": 0.2,
+  "churn_rate_train": 0.2083,
+  "churn_rate_test": 0.1667,
+  "churn_counts_train": {
+    "0": 19,
+    "1": 5
+  },
+  "churn_counts_test": {
+    "0": 5,
+    "1": 1
+  },
+  "train_has_both_churn_classes": true,
+  "test_has_both_churn_classes": true,
+  "encoder_categories": [
+    "Annual",
+    "Monthly",
+    "Quarterly"
+  ],
+  "feature_columns": [
+    "tenure_months",
+    "monthly_charge",
+    "tickets",
+    "contract_Annual",
+    "contract_Monthly",
+    "contract_Quarterly"
+  ],
+  "target_column": "churn",
+  "unseen_contract_rows_train": 0,
+  "unseen_contract_rows_test": 0,
+  "ids_with_multiple_contracts": 0
+}
