@@ -142,16 +142,3 @@ The three cases required by the template are T01 (normal), T02 (missing/empty) a
 * The validation suite is a custom script, not pytest. No model was trained (not part of this task).
 * Hosting / repository links (checklist item) depend on where you upload this folder - not something the code can do.
 
-## 9. Submission checklist self-check (original checklist PDF)
-
-| Checklist item | Status |
-|---|---|
-| Clean table and split plan present | Yes: `outputs/clean_table.csv`, `outputs/split_plan.md` |
-| Working files open; inputs/outputs identifiable | Yes: all CSV/JSON/MD/TXT files load; `original_inputs/` vs `outputs/` vs `validation/` |
-| README describes tools, steps, assumptions, limitations | Yes (this file) |
-| Missing values inspected; contract encoded without leakage | Yes (T01, T04, T07) |
-| At least three validation cases with expected / observed / evidence | Yes (9 cases) |
-| Inputs, assumptions, setup, limitations documented | Yes (sections 5, 6, 8) |
-| No passwords, API keys, real customer records | Yes; all data synthetic |
-| Repository / shared links work | **To do by you** after uploading |
-| Logs readable; sample data labeled synthetic | Yes: `logs/execution_log.txt`, `validation/evidence/`, `SYNTHETIC_*` file names |
